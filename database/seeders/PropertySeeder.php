@@ -14,7 +14,7 @@ class PropertySeeder extends Seeder
      */
     public function run(): void
     {
-        $path = database_path('data/properties.csv');
+        $path = database_path('data/property-data.csv');
 
         if (! File::exists($path)) {
             $this->command->warn("CSV not found: {$path}");
@@ -34,16 +34,18 @@ class PropertySeeder extends Seeder
             return;
         }
 
+        DB::table('properties')->truncate();
+
         $rows = [];
         while (($row = fgetcsv($handle)) !== false) {
             if (count($row) >= 6) {
                 $rows[] = [
                     'name' => trim($row[0], ' "'),
-                    'bedrooms' => (int) $row[1],
-                    'bathrooms' => (int) $row[2],
-                    'storeys' => (int) $row[3],
-                    'garages' => (int) $row[4],
-                    'price' => (int) preg_replace('/[^0-9]/', '', $row[5]),
+                    'price' => (int) preg_replace('/[^0-9]/', '', $row[1]),
+                    'bedrooms' => (int) $row[2],
+                    'bathrooms' => (int) $row[3],
+                    'storeys' => (int) $row[4],
+                    'garages' => (int) $row[5],
                     'created_at' => now(),
                     'updated_at' => now(),
                 ];
