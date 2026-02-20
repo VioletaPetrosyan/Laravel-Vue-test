@@ -1,0 +1,21 @@
+Name,Bedrooms,Bathrooms,Storeys,Garages,Price
+"The Acme",2,1,1,1,500000
+"The Grand",4,2,2,2,750000
+"The Heights",3,2,1,2,600000
+"Sunset Villa",4,3,2,2,890000
+"Riverside Manor",2,1,1,1,420000
+"Park View",3,2,2,1,550000
+"Oakwood House",5,3,2,3,1200000
+"Maple Cottage",2,1,1,1,380000
+"Pine Grove",3,2,1,2,520000
+"Cedar Lodge",4,2,2,2,680000
+"Elm Street Home",2,2,1,1,465000
+"Birch Haven",3,1,1,1,490000
+"Willow Creek",4,3,2,2,825000
+"Ashford Place",2,1,1,1,445000
+"Stonegate",5,4,2,3,1450000
+"Hillcrest",3,2,2,2,620000
+"Lakeside",4,2,1,2,710000
+"Garden View",2,1,1,1,395000
+"Meadow Lane",3,2,1,1,540000
+"Forest Edge",4,2,2,2,765000
